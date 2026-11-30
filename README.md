@@ -1,4 +1,4 @@
-# ProxMenux 简体中文一键安装包（CLI 菜单 + Monitor 仪表盘）
+# ProxMenux 中文语言包一键安装包（CLI 菜单 + Monitor 仪表盘）
 
 给 [ProxMenux](https://github.com/MacRimi/ProxMenux) 加上简体中文：CLI 终端菜单 + Monitor 仪表盘（AppImage）全量中文化，并带**升级自愈**——ProxMenux 升级重建后，中文补丁会自动恢复。
 
@@ -14,12 +14,12 @@
 
 ```bash
 # 方式一：git clone
-git clone https://github.com/dragonff/ProxMenux-zh-installer.git
-cd ProxMenux-zh-installer
+git clone https://github.com/dragonff/ProxMenux-Chinese-Language-Pack.git
+cd ProxMenux-Chinese-Language-Pack
 
 # 方式二：没有 git 时直接下 zip
-curl -L -o zh.zip https://github.com/dragonff/ProxMenux-zh-installer/archive/refs/heads/main.zip
-unzip zh.zip && cd ProxMenux-zh-installer-main
+curl -L -o zh.zip https://github.com/dragonff/ProxMenux-Chinese-Language-Pack/archive/refs/heads/main.zip
+unzip zh.zip && cd ProxMenux-Chinese-Language-Pack-main
 ```
 
 然后以 root 一键安装：
